@@ -1,4 +1,4 @@
-# Kiosk Web Application
+# Webad Application
 
 This repository contains a kiosk-style web application designed for a fullscreen Chromium-based browser.
 
