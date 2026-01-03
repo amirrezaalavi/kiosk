@@ -1,15 +1,25 @@
+import { MainVerticalLayout } from "../components/layout-v2/MainVerticalLayout";
+import { MainContentRow } from "../components/layout-v2/MainContentRow";
+import { BottomAdsRow } from "../components/layout-v2/BottomAdsRow";
+import { ControlBarPlaceholder } from "../components/layout-v2/ControlBarPlaceholder";
+import { VideoStagePlaceholder } from "../components/layout-v2/VideoStagePlaceholder";
+import { AdBoxPlaceholder } from "../components/layout-v2/AdBoxPlaceholder";
+
 export function MainPage() {
   return (
-    <div style={pageStyle}>
-      <h1 style={{ color: "white" }}>Main Page</h1>
-    </div>
+    <MainVerticalLayout
+      main={
+        <MainContentRow
+          controls={<ControlBarPlaceholder />}
+          video={<VideoStagePlaceholder />}
+        />
+      }
+      bottom={
+        <BottomAdsRow
+          leftAd={<AdBoxPlaceholder label="AD A" />}
+          rightAd={<AdBoxPlaceholder label="AD B" />}
+        />
+      }
+    />
   );
 }
-
-const pageStyle: React.CSSProperties = {
-  width: "100%",
-  height: "100%",
-  display: "flex",
-  alignItems: "center",
-  justifyContent: "center"
-};
