@@ -1,4 +1,4 @@
-import { MainVerticalLayout } from "../components/layout-v2/MainVerticalLayout";
+import type { MainVerticalLayout } from "../components/layout-v2/MainVerticalLayout";
 import { MainContentRow } from "../components/layout-v2/MainContentRow";
 import { BottomAdsRow } from "../components/layout-v2/BottomAdsRow";
 import { ControlBarPlaceholder } from "../components/layout-v2/ControlBarPlaceholder";
